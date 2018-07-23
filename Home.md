@@ -40,21 +40,21 @@ CoreData
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- task 1 - Complete UI and all design, implement tabbar view controller
-- task 2 - Add feature where users get to create a new game and add players
-- task 3 - implement core data to save all the score of previous players
+- task 1 - Complete UI and all design, implement tabbar view controller - 2 day
+- task 2 - Add feature where users get to create a new game and add players - 2 days
+- task 3 - implement core data to save all the scores of previous players -  1 day
 - [...]
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
-- task 1 - Add countdown feature, buzzer feature
-- task 2 - Add other features that I think of
-- task 3 - Extra time for hiccups
+- task 1 - Add countdown feature, buzzer feature - 2 days
+- task 2 - Add other features that I think of - 1 day
+- task 3 - Extra time for hiccups - 2 days
 - [...]
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
-- task 1 - Finish any feature that needs to be finished
-- task 2 - Fix bugs and make app run smoothly.  User test
-- task 3 - Submit to appstore.
+- task 1 - Finish any feature that needs to be finished - 1 day
+- task 2 - Fix bugs and make app run smoothly.  User test - 2 days
+- task 3 - Submit to appstore. - 1 day
 - [...]
